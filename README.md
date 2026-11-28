@@ -1,7 +1,7 @@
 # Information-Retrieval-Project
 
 ## Overview
-The **Information-Retrieval-Project** is a simple search engine implementation that demonstrates key algorithms used in information retrieval. This project covers the basics of indexing and searching using techniques like Word-document Matrix, Inverted Index, and TF/IDF (Term Frequency-Inverse Document Frequency). It can be used as an educational tool to understand the inner workings of search engines and how they retrieve relevant information from a corpus of documents.
+The **Information-Retrieval-Project** is a core search engine implementation that demonstrates key algorithms used in information retrieval. This project covers the core of indexing and searching using techniques like Word-document Matrix, Inverted Index, and TF/IDF (Term Frequency-Inverse Document Frequency). 
 
 ## Features
 - **Word-document Matrix**: Representation of the relationship between words and documents using a matrix.
